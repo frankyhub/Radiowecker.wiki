@@ -1,6 +1,8 @@
 ## LDR verdrahten
 
+![Bild(https://github.com/frankyhub/Radiowecker/blob/main/pic/LDR.png)
 
+![Bild(https://github.com/frankyhub/Radiowecker/blob/main/pic/Schaltplan.png)
 
 
 
